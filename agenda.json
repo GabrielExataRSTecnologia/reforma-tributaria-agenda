@@ -1,0 +1,5 @@
+{
+ "leia": "Agenda do AtualizaRT2027 (Reforma Tributaria). Assinada: nao edite a mao, use o painel.",
+ "conteudo": "{\n \"formato\": 1,\n \"numero\": 1,\n \"observacao\": \"Agenda inicial: 01/01/2027 (como a lei está hoje). Se prorrogar, a data muda pelo painel.\",\n \"pausada\": false,\n \"encerrar\": false,\n \"endereco\": null,\n \"etapas\": [\n  {\n   \"acao\": \"aliquotas\",\n   \"inicio\": \"2027-01-01T00:00\",\n   \"descricao\": \"Reforma 2027\",\n   \"cbs\": {\n    \"para\": \"10.40\",\n    \"se_estiver_em\": [\n     \"0.90\",\n     \"0\",\n     null\n    ]\n   },\n   \"ibs\": {\n    \"para\": [\n     \"0.05\",\n     \"0.05\"\n    ],\n    \"se_estiver_em\": [\n     [\n      \"0.10\",\n      \"0.00\"\n     ]\n    ]\n   },\n   \"rthabilitar\": \"S\"\n  }\n ],\n \"programa\": {},\n \"publicada_em\": \"21/12/2026 12:22\"\n}",
+ "assinatura": "NkfdieGx/8fzYiSDNpQQMaGhrEjrqLbcJv+OjB6Td7cYBeE0WFzTKy9+/1EJxpJI/P+6v5/kixZzkCD0snzuDg=="
+}
